@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.anchormacro.mixin",
+  "refmap": "anchor_macro-refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerInteractionManagerMixin",
+    "MouseMixin",
+    "RenderLayersAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

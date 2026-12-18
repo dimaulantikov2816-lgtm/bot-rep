@@ -1,0 +1,17 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.aquavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LevelRendererMixin",
+    "ScreenEffectRendererMixin",
+    "ItemInHandRendererMixin",
+    "EndCrystalModelMixin",
+    "EndCrystalRendererMixin",
+    "EntityHitboxDebugRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

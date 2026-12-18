@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.aquavisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LivingEntityClientMixin",
+    "ClientPacketListenerMixin",
+    "SkyRendererMixin",
+    "PackRepositoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

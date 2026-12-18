@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "astra_fusion",
+  "version": "1.0.0",
+  "name": "Astra Fusion",
+  "description": "A unified client combining AquaVisuals, EnchantedClient and Astra UI.",
+  "authors": ["Astra"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {"client": ["dev.astra.AstraFusionClient"]},
+  "mixins": [
+    {"config":"aquavisuals.client.mixins.json","environment":"client"},
+    {"config":"aquavisuals.extra.mixins.json","environment":"client"},
+    {"config":"anchor_macro.mixins.json","environment":"client"},
+    {"config":"astrafusion.mixins.json","environment":"client"}
+  ],
+  "depends": {"fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*"},
+  "suggests": {"modmenu":"*"}
+}

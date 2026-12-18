@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.astra.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ScreenRedirectMixin"],
+  "injectors": {"defaultRequire": 1}
+}
